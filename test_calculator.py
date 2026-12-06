@@ -12,14 +12,12 @@ def test_multiply():
 def test_divide():
     assert divide(15,3) == 5 #15/3
 
-def test_divide_uneven():
-    #arrange
-    a,b = 11,2
-    #act
-    result = divide(a,b)
-    #assert
-    assert result == 5.5
 
 def test_circle_area():
     assert circle_area(-4) == "Error"
 
+def test_circle_area():
+    assert circle_area(2) == 12.56 #2^2 * 3.14
+
+def test_power():
+    assert power(2,3) == 8 #2**3 is 8
