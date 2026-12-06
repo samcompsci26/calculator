@@ -1,4 +1,4 @@
-from calculator import add,subtract,multiply,divide,circle_area
+from calculator import add,subtract,multiply,divide,circle_area,power
 
 def test_add(): #arrange is 2,3 being input, act and assert are being combined into one line on the function
     assert add(2,3) == 5
