@@ -8,7 +8,3 @@
 5. test circle area
 6. powers
 7. displaying a result
-
-//Test by entering a couple of numbers and ensuring outputs are correct
-to BODMAS.
-
