@@ -18,22 +18,23 @@ submit the final CI run as a separate PDF or screenshot.
 
 - Starting commit: 88b3c403c1dfe649776dc295544e923081a54363
 
-- Reused lab files, tests and examples: [identify and acknowledge]
-- Feature branch and PR: [name, URL and saved PR file in evidence/]
-- Self-review: [what you checked in the diff and the outcome]
+- Reused lab files, tests and examples: calculator.py check.sh Dockerfile exam.uraz math_exam.py README.md REQUIREMENTS.md requirements-dev.txt run.sh test_calculator.py ci.yml release.yml
+- Feature branch and PR: [name: coursework, (https://github.com/samcompsci26/calculator/pull/4) /]
+- Self-review: [check what i have to stage]
 
 ## 2. Test failure, diagnosis and fix
 
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
-- Failing/passing local runs: [commands, outcomes and saved log paths]
-- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
-- CI diagnosis: [event, runner, job, failed step and useful log message]
-- Cause and implementation fix: [explain what changed and why]
+- Requirement and retained test: [R number 6, test_calculator.py/ function power()]
+- Expected result and actual failure: [expected result is test to fail since the function wasn't yet created]
+- Before/fix commits: [7fd8a62c8c0db60d2ab3a00dd075450dc5b065b0]
+- Failing/passing local runs: [python3 -m pytest -v
+, outcomes (FAILED test_calculator.py::test_power - NameError: name 'power' is not defined) and saved log paths (.pytest_cache/v/cache/lastfailed)]
+- Failing/passing CI runs: [https://github.com/samcompsci26/calculator/pull/7, matching commit hashes (7fd8a62c8c0db60d2ab3a00dd075450dc5b065b0)and saved files in evidence (calculator.py and test_calculator.py)/]
+- CI diagnosis: [pull request, Ubuntu 26.04.1, tests, Step 2 coursework, and (FAILED test_calculator.py::test_power - NameError: name 'power' is not defined)]
+- Cause and implementation fix: [caused by the function not being delcared in calculator.py so i needed to create the function then import it into test_calculator.py and merge them to main.]
 
 ## 3. Repeatable checks and local hook
 
